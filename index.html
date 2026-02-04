@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Volleyball Draft</title>
+    </head>
+    <body>
+        <div id="app">
+            <header>
+                <h1>🏐 Volleyball Draft</h1>
+            </header>
+
+            <main>
+                <!-- Setup Section -->
+                <section id="setup-section" class="section">
+                    <h2>Setup</h2>
+
+                    <div class="input-group">
+                        <h3>Add Captains</h3>
+                        <div class="form-row">
+                            <input
+                                type="text"
+                                id="captain-input"
+                                placeholder="Enter captain name"
+                            />
+                            <button
+                                id="add-captain-btn"
+                                class="btn btn-primary"
+                            >
+                                Add Captain
+                            </button>
+                        </div>
+                        <ul id="captains-list" class="list"></ul>
+                    </div>
+
+                    <div class="input-group">
+                        <h3>Add Players</h3>
+                        <div class="form-row">
+                            <input
+                                type="text"
+                                id="player-input"
+                                placeholder="Enter player name"
+                            />
+                            <button id="add-player-btn" class="btn btn-primary">
+                                Add Player
+                            </button>
+                        </div>
+                        <ul id="players-list" class="list"></ul>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button id="start-draft-btn" class="btn btn-success">
+                            Start Draft
+                        </button>
+                        <button id="reset-btn" class="btn btn-danger">
+                            Reset All
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Draft Section -->
+                <section id="draft-section" class="section hidden">
+                    <h2>Draft in Progress</h2>
+
+                    <div id="current-turn" class="current-turn"></div>
+
+                    <div id="available-players" class="draft-area">
+                        <h3>Available Players</h3>
+                        <ul id="draft-players-list" class="draft-list"></ul>
+                    </div>
+
+                    <div id="teams-area" class="teams-container"></div>
+
+                    <div class="action-buttons">
+                        <button
+                            id="back-to-setup-btn"
+                            class="btn btn-secondary"
+                        >
+                            Back to Setup
+                        </button>
+                    </div>
+                </section>
+            </main>
+        </div>
+        <script type="module" src="/src/main.js"></script>
+    </body>
+</html>
